@@ -465,7 +465,8 @@ if ($_POST['submit'] == "Registrar") {
 			echo " selected";
 	print '
 		></option>';
-		for ($Ianio=1999;$Ianio>=1950;$Ianio--){
+		$startingYear = date("Y") - 16;
+		for ($Ianio=$startingYear;$Ianio>=1950;$Ianio--){
 			print '<option value='.$Ianio;
 			if ($_POST['I_b_year']==$Ianio)
 				echo " selected";
