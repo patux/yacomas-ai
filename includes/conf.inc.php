@@ -22,15 +22,15 @@ $adminmail='admin@yourdomain';
 // The mail to provide to all the users, and the mail that will be used to send mails for New account or reset account.
 $general_mail='noreply@yourdomain';
 // The name for the conference where yacomas is used
-$conference_name="Your conference name";
+$conference_name="Test conference";
 // Copyright information customized for the admin of yacomas and the conference that uses it
-$copyright_author="Your copytright author";
+$copyright_author="the developer";
 // Year for the custom copyright information  
-$copyright_year="Your copyright year";
+$copyright_year="2025";
 // Link for the admin of yacomas and the conference that uses it
-$link_author="link author";
+$link_author="http://localhost:8080";
 // Link for the conference 
-$conference_link="http://yourhost/yacomas";
+$conference_link="http://localhost:8080/yacomas";
 // Image to show at the top-center for yacomas that image should exist into yacomas/images/ directory
 $conference_logo="yacomas.png";
 // Workshops max limit to be used 
