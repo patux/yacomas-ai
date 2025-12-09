@@ -1,23 +1,27 @@
 <?php 
 global $rootpath,$bgcolor,$conference_name,$general_mail,$copyright_author,$copyright_year,$link_author,$conference_logo, $colorBorder;
+global $archivos;
 // rootpath es usada para decirle a yacomas 
 // cual es el directorio raiz de el sitio web
 // en el que estamos instalando yacomas
 // Estos paths siempre son con respecto al DocumentRoot de apache
 // No al path completo como /home/sitio/ y /home/sitio/yacomas
 // Mas info en Doc
-global $archivos;
 // Variable that is unusefull now do not modify it should be removed soon
 $fslpath='';
 // rootpath - This is the root directory for yacomas, starting from the DocumentRoot from Apache
-// ex. httpd.conf has DocumentRoot = /var/www/
-//     yacomas is stored into /var/www/yacomas/
+// ex. httpd.conf has DocumentRoot = /var/www/html
+//     yacomas is stored into /var/www/html/yacomas/
 //     $rootpath="/yacomas";
 $rootpath='/yacomas';
 // The place where the files from the speakers will be stored   
 // The directory must be created and give the specific permissions in order to apache can write inside that directory
-$archivos = "/www/yacomas/documentos/";
-// The mail to provide users who have PROBLEMS, WARNINGS with Yacomas.
+// This directory is with the system: DocumentRoot + $rootpath + documentos
+// ex. httpd.conf has DocumentRoot = /var/www/html
+//     yacomas is stored into /var/www/html/yacomas
+//     $archivos = /var/www/html/yacomas/documentos
+$archivos = "/var/www/html/yacomas/documentos/";
+// The mail to provide users who have PROBLEMS, WARNINGS with YaCOMAS.
 $adminmail='admin@yourdomain';
 // The mail to provide to all the users, and the mail that will be used to send mails for New account or reset account.
 $general_mail='noreply@yourdomain';
