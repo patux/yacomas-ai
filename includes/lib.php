@@ -12,7 +12,6 @@ function send_mail($myname, $myemail, $contactname, $contactemail, $subject, $me
 //--------------------------------
 function generatePassword() {
 
-    $salt = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890";
     srand((double)microtime()*1000000);  
     $i = 0;
     while ($i < 15) {  // change for other length

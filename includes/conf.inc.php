@@ -1,6 +1,10 @@
 <?php 
 global $rootpath,$bgcolor,$conference_name,$general_mail,$copyright_author,$copyright_year,$link_author,$conference_logo, $colorBorder;
 global $archivos;
+////
+// IMPORTANTE
+// Cambiar el salt para cada instalacion de YaCOMAS
+define(salt,"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890");
 // rootpath es usada para decirle a yacomas 
 // cual es el directorio raiz de el sitio web
 // en el que estamos instalando yacomas
