@@ -1,8 +1,8 @@
--- MySQL dump 10.13  Distrib 5.1.54, for debian-linux-gnu (i686)
+-- MySQL dump 10.13  Distrib 5.5.62, for debian-linux-gnu (x86_64)
 --
--- Host: localhost    Database: fslyacomas
+-- Host: localhost    Database: yacomas_db
 -- ------------------------------------------------------
--- Server version	5.1.54-1ubuntu4
+-- Server version	5.5.62-0ubuntu0.14.04.1
 
 /*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
 /*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
@@ -53,7 +53,7 @@ CREATE TABLE `administrador` (
 
 LOCK TABLES `administrador` WRITE;
 /*!40000 ALTER TABLE `administrador` DISABLE KEYS */;
-INSERT INTO administrador VALUES (1,'admin',md5('admin'),'Administrador','Principal','admin-fsl@glo.org.mx',1);
+INSERT INTO `administrador` VALUES (1,'admin','21232f297a57a5a743894a0e4a801fc3','Administrador','Principal','admin-fsl@glo.org.mx',1);
 /*!40000 ALTER TABLE `administrador` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -85,6 +85,15 @@ CREATE TABLE `asistente` (
   PRIMARY KEY (`id`,`login`,`id_estudios`,`id_tasistente`,`id_estado`,`id_pago`)
 ) ENGINE=MyISAM AUTO_INCREMENT=712 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `asistente`
+--
+
+LOCK TABLES `asistente` WRITE;
+/*!40000 ALTER TABLE `asistente` DISABLE KEYS */;
+/*!40000 ALTER TABLE `asistente` ENABLE KEYS */;
+UNLOCK TABLES;
 
 --
 -- Table structure for table `config`
@@ -251,6 +260,15 @@ CREATE TABLE `evento` (
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
+-- Dumping data for table `evento`
+--
+
+LOCK TABLES `evento` WRITE;
+/*!40000 ALTER TABLE `evento` DISABLE KEYS */;
+/*!40000 ALTER TABLE `evento` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `evento_ocupa`
 --
 
@@ -266,6 +284,14 @@ CREATE TABLE `evento_ocupa` (
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
+--
+-- Dumping data for table `evento_ocupa`
+--
+
+LOCK TABLES `evento_ocupa` WRITE;
+/*!40000 ALTER TABLE `evento_ocupa` DISABLE KEYS */;
+/*!40000 ALTER TABLE `evento_ocupa` ENABLE KEYS */;
+UNLOCK TABLES;
 
 --
 -- Table structure for table `factura`
@@ -288,6 +314,15 @@ CREATE TABLE `factura` (
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
+-- Dumping data for table `factura`
+--
+
+LOCK TABLES `factura` WRITE;
+/*!40000 ALTER TABLE `factura` DISABLE KEYS */;
+/*!40000 ALTER TABLE `factura` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `fecha_evento`
 --
 
@@ -301,6 +336,15 @@ CREATE TABLE `fecha_evento` (
   PRIMARY KEY (`id`)
 ) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `fecha_evento`
+--
+
+LOCK TABLES `fecha_evento` WRITE;
+/*!40000 ALTER TABLE `fecha_evento` DISABLE KEYS */;
+/*!40000 ALTER TABLE `fecha_evento` ENABLE KEYS */;
+UNLOCK TABLES;
 
 --
 -- Table structure for table `hospedajep`
@@ -320,6 +364,15 @@ CREATE TABLE `hospedajep` (
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
+-- Dumping data for table `hospedajep`
+--
+
+LOCK TABLES `hospedajep` WRITE;
+/*!40000 ALTER TABLE `hospedajep` DISABLE KEYS */;
+/*!40000 ALTER TABLE `hospedajep` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `inscribe`
 --
 
@@ -334,6 +387,15 @@ CREATE TABLE `inscribe` (
   PRIMARY KEY (`id_asistente`,`id_evento`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `inscribe`
+--
+
+LOCK TABLES `inscribe` WRITE;
+/*!40000 ALTER TABLE `inscribe` DISABLE KEYS */;
+/*!40000 ALTER TABLE `inscribe` ENABLE KEYS */;
+UNLOCK TABLES;
 
 --
 -- Table structure for table `inscripcionp`
@@ -352,6 +414,15 @@ CREATE TABLE `inscripcionp` (
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
+-- Dumping data for table `inscripcionp`
+--
+
+LOCK TABLES `inscripcionp` WRITE;
+/*!40000 ALTER TABLE `inscripcionp` DISABLE KEYS */;
+/*!40000 ALTER TABLE `inscripcionp` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `lugar`
 --
 
@@ -366,6 +437,15 @@ CREATE TABLE `lugar` (
   PRIMARY KEY (`id`)
 ) ENGINE=MyISAM AUTO_INCREMENT=15 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `lugar`
+--
+
+LOCK TABLES `lugar` WRITE;
+/*!40000 ALTER TABLE `lugar` DISABLE KEYS */;
+/*!40000 ALTER TABLE `lugar` ENABLE KEYS */;
+UNLOCK TABLES;
 
 --
 -- Table structure for table `orientacion`
@@ -417,6 +497,15 @@ CREATE TABLE `pago` (
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
+-- Dumping data for table `pago`
+--
+
+LOCK TABLES `pago` WRITE;
+/*!40000 ALTER TABLE `pago` DISABLE KEYS */;
+/*!40000 ALTER TABLE `pago` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `ponente`
 --
 
@@ -443,8 +532,18 @@ CREATE TABLE `ponente` (
   `id_estudios` int(10) unsigned NOT NULL DEFAULT '0',
   `id_estado` int(10) unsigned NOT NULL DEFAULT '0',
   PRIMARY KEY (`id`,`login`,`id_estudios`,`id_estado`)
-) ENGINE=MyISAM AUTO_INCREMENT=98 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=99 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `ponente`
+--
+
+LOCK TABLES `ponente` WRITE;
+/*!40000 ALTER TABLE `ponente` DISABLE KEYS */;
+INSERT INTO `ponente` VALUES (98,'ponente1','5f4dcc3b5aa765d61d8327deb882cf99','Ponente','Numero 1','M','ponente@test.com','','','','soy ponente1','','','2009-01-01','2025-12-09 18:41:55','2025-12-09 18:41:55',1,1);
+/*!40000 ALTER TABLE `ponente` ENABLE KEYS */;
+UNLOCK TABLES;
 
 --
 -- Table structure for table `prop_nivel`
@@ -544,8 +643,18 @@ CREATE TABLE `propuesta` (
   `tipoFile` varchar(25) DEFAULT NULL,
   `dirFile` varchar(255) DEFAULT NULL,
   PRIMARY KEY (`id`,`id_ponente`,`id_administrador`,`id_orientacion`,`id_status`,`id_prop_tipo`)
-) ENGINE=MyISAM AUTO_INCREMENT=187 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=191 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `propuesta`
+--
+
+LOCK TABLES `propuesta` WRITE;
+/*!40000 ALTER TABLE `propuesta` DISABLE KEYS */;
+INSERT INTO `propuesta` VALUES (187,'Ponente1 Ponencia1',1,1,'bla bla bla ponente1 ponencia1','','',98,1,0,1,1,'2025-12-09 18:42:48','2025-12-09 18:42:48','Omarchy Hotkeys Cheat Sheet.pdf','application/pdf','/var/www/html/yacomas/documentos/ponente1-Omarchy Hotkeys Cheat Sheet.pdf'),(188,'Ponente1 Taller1',1,4,'Ponente1 Taller1 bla bla bla','','',98,50,0,2,1,'2025-12-09 19:16:32','2025-12-09 19:16:32','qwen3-coder-30a3-main.jpg','image/jpeg','/var/www/html/yacomas/documentos/ponente1-qwen3-coder-30a3-main.jpg'),(189,'Ponente1 Tutorial1',2,2,'Ponente1 Tutorial1 \r\nTest test test','','',98,51,0,4,1,'2025-12-09 19:17:44','2025-12-09 19:17:44',NULL,NULL,NULL),(190,'Ponente1 PlaticaInformal1',3,1,'Ponente1 PlaticaInformal1\r\nbla bla bla bla','','',98,2,0,7,1,'2025-12-09 19:18:30','2025-12-09 19:18:30',NULL,NULL,NULL);
+/*!40000 ALTER TABLE `propuesta` ENABLE KEYS */;
+UNLOCK TABLES;
 
 --
 -- Table structure for table `tadmin`
@@ -617,7 +726,7 @@ CREATE TABLE `tcuota` (
 
 LOCK TABLES `tcuota` WRITE;
 /*!40000 ALTER TABLE `tcuota` DISABLE KEYS */;
-INSERT INTO `tcuota` VALUES (1,'Estudiantes/Docentes/Personal UdG A-15 Oct','100.00'),(2,'Estudiantes/Docentes/Personal UdG D-15 Oct','150.00'),(3,'Estudiantes/Docentes Otra Universidad A-15 Oct','150.00'),(4,'Estudiantes/Docentes Otra Universidad D-15 Oct','200.00'),(5,'Publico General A-15 Oct','250.00'),(6,'Publico General D-15 Oct','300.00'),(7,'Inscripcion de Cortesia','0.00');
+INSERT INTO `tcuota` VALUES (1,'Estudiantes/Docentes/Personal UdG A-15 Oct',100.00),(2,'Estudiantes/Docentes/Personal UdG D-15 Oct',150.00),(3,'Estudiantes/Docentes Otra Universidad A-15 Oct',150.00),(4,'Estudiantes/Docentes Otra Universidad D-15 Oct',200.00),(5,'Publico General A-15 Oct',250.00),(6,'Publico General D-15 Oct',300.00),(7,'Inscripcion de Cortesia',0.00);
 /*!40000 ALTER TABLE `tcuota` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -642,7 +751,7 @@ CREATE TABLE `thospedaje` (
 
 LOCK TABLES `thospedaje` WRITE;
 /*!40000 ALTER TABLE `thospedaje` DISABLE KEYS */;
-INSERT INTO `thospedaje` VALUES (1,'Sencilla Plan Americano','1166.66'),(2,'Sencilla Todo Incluido','1266.66'),(3,'Doble Plan Americano','600.00'),(4,'Doble Todo Incluido','883.33'),(5,'Triple Plan Americano','533.33'),(6,'Triple Todo Incluido','800.00'),(7,'Cuadruple Plan Americano','500.00'),(8,'Cuadruple Todo Incluido','750.00'),(9,'Menor c/cargo (edad 6-12) Todo Incluido','400.00'),(10,'Menor c/cargo (edad 6-12) Plan Americano','240.00');
+INSERT INTO `thospedaje` VALUES (1,'Sencilla Plan Americano',1166.66),(2,'Sencilla Todo Incluido',1266.66),(3,'Doble Plan Americano',600.00),(4,'Doble Todo Incluido',883.33),(5,'Triple Plan Americano',533.33),(6,'Triple Todo Incluido',800.00),(7,'Cuadruple Plan Americano',500.00),(8,'Cuadruple Todo Incluido',750.00),(9,'Menor c/cargo (edad 6-12) Todo Incluido',400.00),(10,'Menor c/cargo (edad 6-12) Plan Americano',240.00);
 /*!40000 ALTER TABLE `thospedaje` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -655,4 +764,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2012-02-04 18:45:04
+-- Dump completed on 2025-12-10 17:14:05
