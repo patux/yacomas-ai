@@ -1,0 +1,6 @@
+!.gitignore
+/documentos/!index.html
+/fotos/!index.html
+/fotos/ponentes/!index.html
+/documentos/*
+/fotos/ponentes/*
