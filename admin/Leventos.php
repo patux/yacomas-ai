@@ -2,7 +2,7 @@
 include "../includes/lib.php";
 include "../includes/conf.inc.php";
 beginSession('R');
-$idponente=$_SESSION['YACOMASVARS']['rootid'];
+$idadmin=$_SESSION['YACOMASVARS']['rootid'];
 
 $link=conectaBD();
 
