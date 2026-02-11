@@ -22,7 +22,7 @@
 DROP DATABASE IF EXISTS yacomas_db; 
 CREATE DATABASE yacomas_db;
 GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP
-ON yacomas_db.* TO 'yacomas_user'@'localhost' IDENTIFIED BY 'yacomas_pwd';
+ON yacomas_db.* TO yacomas_user IDENTIFIED BY 'yacomas_pwd';
 
 CREATE DATABASE /*!32312 IF NOT EXISTS*/ `yacomas_db` /*!40100 DEFAULT CHARACTER SET latin1 */;
 
