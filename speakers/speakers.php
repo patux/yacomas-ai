@@ -142,5 +142,10 @@ for ($i = 0; $i < count($ponente_array); $i++)
 		<?php
 	}
 imprimeCajaBottom();
+retorno();
+retorno();
+?>
+<center><input type="button" value="Regresar" onClick=location.href="../"></center>
+<?php
 imprimePie();
 ?>

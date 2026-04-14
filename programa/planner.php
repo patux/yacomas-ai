@@ -33,5 +33,8 @@ retorno();
 echo $Planner->createLegend();
 retorno();
 retorno();
+?>
+<center><input type="button" value="Regresar" onClick=location.href="../"></center>
+<?php
 imprimePie();
 ?>

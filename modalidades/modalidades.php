@@ -49,5 +49,10 @@ En las conferencias magistrales se expondr&aacute;n los temas o t&oacute;picos q
 retorno();
 retorno();
 imprimeCajaBottom();
+retorno();
+retorno();
+?>
+<center><input type="button" value="Regresar" onClick=location.href="../"></center>
+<?php
 imprimePie();
 ?>
