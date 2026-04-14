@@ -44,7 +44,7 @@ CREATE TABLE `administrador` (
   `mail` varchar(100) NOT NULL DEFAULT '',
   `id_tadmin` int(10) NOT NULL DEFAULT '0',
   PRIMARY KEY (`id`,`login`,`id_tadmin`)
-) ENGINE=MyISAM AUTO_INCREMENT=27 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -53,7 +53,7 @@ CREATE TABLE `administrador` (
 
 LOCK TABLES `administrador` WRITE;
 /*!40000 ALTER TABLE `administrador` DISABLE KEYS */;
-INSERT INTO `administrador` VALUES (1,'admin','21232f297a57a5a743894a0e4a801fc3','Administrador','Principal','admin-fsl@glo.org.mx',1);
+INSERT INTO `administrador` VALUES (1,'admin',md5('admin'),'Administrador','Principal','admin-fsl@glo.org.mx',1);
 /*!40000 ALTER TABLE `administrador` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -83,7 +83,7 @@ CREATE TABLE `asistente` (
   `id_estado` int(10) unsigned NOT NULL DEFAULT '0',
   `id_pago` int(10) unsigned NOT NULL DEFAULT '0',
   PRIMARY KEY (`id`,`login`,`id_estudios`,`id_tasistente`,`id_estado`,`id_pago`)
-) ENGINE=MyISAM AUTO_INCREMENT=712 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -205,7 +205,7 @@ CREATE TABLE `estado` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
   `descr` varchar(100) DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM AUTO_INCREMENT=37 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=34 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -256,7 +256,7 @@ CREATE TABLE `evento` (
   `reg_time` datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
   `act_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`,`id_propuesta`,`id_administrador`)
-) ENGINE=MyISAM AUTO_INCREMENT=127 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -310,7 +310,7 @@ CREATE TABLE `factura` (
   `cp` varchar(10) NOT NULL DEFAULT '',
   `ciudad` varchar(100) DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM AUTO_INCREMENT=35 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -334,7 +334,7 @@ CREATE TABLE `fecha_evento` (
   `fecha` date DEFAULT NULL,
   `descr` varchar(50) DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -360,7 +360,7 @@ CREATE TABLE `hospedajep` (
   `no_personas` int(10) unsigned NOT NULL DEFAULT '0',
   `no_noches` int(10) unsigned NOT NULL DEFAULT '0',
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM AUTO_INCREMENT=141 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -410,7 +410,7 @@ CREATE TABLE `inscripcionp` (
   `id_tcuota` int(10) unsigned NOT NULL DEFAULT '0',
   `no_personas` int(10) unsigned NOT NULL DEFAULT '0',
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM AUTO_INCREMENT=175 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -435,7 +435,7 @@ CREATE TABLE `lugar` (
   `nombre_lug` varchar(100) NOT NULL DEFAULT '',
   `ubicacion` varchar(100) NOT NULL DEFAULT '',
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM AUTO_INCREMENT=15 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -493,7 +493,7 @@ CREATE TABLE `pago` (
   `comentarios` text,
   `act_time` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM AUTO_INCREMENT=162 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=1 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -532,7 +532,7 @@ CREATE TABLE `ponente` (
   `id_estudios` int(10) unsigned NOT NULL DEFAULT '0',
   `id_estado` int(10) unsigned NOT NULL DEFAULT '0',
   PRIMARY KEY (`id`,`login`,`id_estudios`,`id_estado`)
-) ENGINE=MyISAM AUTO_INCREMENT=99 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -541,7 +541,7 @@ CREATE TABLE `ponente` (
 
 LOCK TABLES `ponente` WRITE;
 /*!40000 ALTER TABLE `ponente` DISABLE KEYS */;
-INSERT INTO `ponente` VALUES (98,'ponente1','5f4dcc3b5aa765d61d8327deb882cf99','Ponente','Numero 1','M','ponente@test.com','','','','soy ponente1','','','2009-01-01','2025-12-09 18:41:55','2025-12-09 18:41:55',1,1);
+INSERT INTO `ponente` VALUES (1,'ponente1','5f4dcc3b5aa765d61d8327deb882cf99','Ponente','Numero 1','M','ponente@test.com','','','','soy ponente1','','','2009-01-01','2025-12-09 18:41:55','2025-12-09 18:41:55',1,1);
 /*!40000 ALTER TABLE `ponente` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -643,7 +643,7 @@ CREATE TABLE `propuesta` (
   `tipoFile` varchar(25) DEFAULT NULL,
   `dirFile` varchar(255) DEFAULT NULL,
   PRIMARY KEY (`id`,`id_ponente`,`id_administrador`,`id_orientacion`,`id_status`,`id_prop_tipo`)
-) ENGINE=MyISAM AUTO_INCREMENT=191 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=5 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -652,7 +652,7 @@ CREATE TABLE `propuesta` (
 
 LOCK TABLES `propuesta` WRITE;
 /*!40000 ALTER TABLE `propuesta` DISABLE KEYS */;
-INSERT INTO `propuesta` VALUES (187,'Ponente1 Ponencia1',1,1,'bla bla bla ponente1 ponencia1','','',98,1,0,1,1,'2025-12-09 18:42:48','2025-12-09 18:42:48','Omarchy Hotkeys Cheat Sheet.pdf','application/pdf','/var/www/html/yacomas/documentos/ponente1-Omarchy Hotkeys Cheat Sheet.pdf'),(188,'Ponente1 Taller1',1,4,'Ponente1 Taller1 bla bla bla','','',98,50,0,2,1,'2025-12-09 19:16:32','2025-12-09 19:16:32','qwen3-coder-30a3-main.jpg','image/jpeg','/var/www/html/yacomas/documentos/ponente1-qwen3-coder-30a3-main.jpg'),(189,'Ponente1 Tutorial1',2,2,'Ponente1 Tutorial1 \r\nTest test test','','',98,51,0,4,1,'2025-12-09 19:17:44','2025-12-09 19:17:44',NULL,NULL,NULL),(190,'Ponente1 PlaticaInformal1',3,1,'Ponente1 PlaticaInformal1\r\nbla bla bla bla','','',98,2,0,7,1,'2025-12-09 19:18:30','2025-12-09 19:18:30',NULL,NULL,NULL);
+INSERT INTO `propuesta` VALUES (1,'Ponente1 Ponencia1',1,1,'bla bla bla ponente1 ponencia1','','',1,1,0,1,1,'2025-12-09 18:42:48','2025-12-09 18:42:48','Omarchy Hotkeys Cheat Sheet.pdf','application/pdf','/var/www/html/yacomas/documentos/ponente1-Omarchy Hotkeys Cheat Sheet.pdf'),(2,'Ponente1 Taller1',1,4,'Ponente1 Taller1 bla bla bla','','',1,50,0,2,1,'2025-12-09 19:16:32','2025-12-09 19:16:32','qwen3-coder-30a3-main.jpg','image/jpeg','/var/www/html/yacomas/documentos/ponente1-qwen3-coder-30a3-main.jpg'),(3,'Ponente1 Tutorial1',2,2,'Ponente1 Tutorial1 \r\nTest test test','','',1,51,0,4,1,'2025-12-09 19:17:44','2025-12-09 19:17:44',NULL,NULL,NULL),(4,'Ponente1 PlaticaInformal1',3,1,'Ponente1 PlaticaInformal1\r\nbla bla bla bla','','',1,2,0,7,1,'2025-12-09 19:18:30','2025-12-09 19:18:30',NULL,NULL,NULL);
 /*!40000 ALTER TABLE `propuesta` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -692,7 +692,7 @@ CREATE TABLE `tasistente` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
   `descr` varchar(100) DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM AUTO_INCREMENT=5 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=4 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -742,7 +742,7 @@ CREATE TABLE `thospedaje` (
   `descr` varchar(100) DEFAULT NULL,
   `costo` decimal(15,2) unsigned NOT NULL DEFAULT '0.00',
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM AUTO_INCREMENT=15 DEFAULT CHARSET=utf8;
+) ENGINE=MyISAM AUTO_INCREMENT=11 DEFAULT CHARSET=utf8;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
