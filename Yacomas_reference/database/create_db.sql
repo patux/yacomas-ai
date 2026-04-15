@@ -53,7 +53,7 @@ CREATE TABLE `administrador` (
 
 LOCK TABLES `administrador` WRITE;
 /*!40000 ALTER TABLE `administrador` DISABLE KEYS */;
-INSERT INTO `administrador` VALUES (1,'admin',md5('admin'),'Administrador','Principal','admin-fsl@glo.org.mx',1);
+INSERT INTO `administrador` VALUES (1,'admin',md5('admin'),'Administrador','Principal','admin-fsl@glo.org.mx',10);
 /*!40000 ALTER TABLE `administrador` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -677,7 +677,7 @@ CREATE TABLE `tadmin` (
 
 LOCK TABLES `tadmin` WRITE;
 /*!40000 ALTER TABLE `tadmin` DISABLE KEYS */;
-INSERT INTO `tadmin` VALUES (1,'Total',NULL),(2,'Parcial',NULL),(3,'Evaluador',NULL),(4,'Registro',NULL),(5,'Caja',NULL);
+INSERT INTO `tadmin` VALUES (10,'Total',NULL),(13,'Ponencias y Ponentes',NULL),(20,'Parcial',NULL),(30,'Evaluador',NULL),(40,'Registro',NULL),(50,'Caja',NULL);
 /*!40000 ALTER TABLE `tadmin` ENABLE KEYS */;
 UNLOCK TABLES;
 
