@@ -1,1 +1,0 @@
-To resume this session: gemini --resume b12369e3-ad29-4c64-a617-5c256a137caf  

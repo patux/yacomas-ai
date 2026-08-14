@@ -1,2 +1,0 @@
-Resume this session with qwen35:
-claude --resume 52e07c12-8c22-4575-b3ae-7e5fe8de34b3
